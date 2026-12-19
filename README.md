@@ -40,6 +40,22 @@ This project focuses on predicting customer subscription churn using machine lea
 ## Project Notebook
 [View Kaggle Notebook](https://www.kaggle.com/code/hariprasath9/notebookc4f4eb3ec9)
 
+## Project Screenshots
+### 1. Model Training Output
+![Model Training](Screenshot%202026-12-19%20180620.png)
+
+### 2. Model Comparison
+![Model Comparison](Screenshot%202026-12-19%20180919.png)
+
+### 3. Classification Report
+![Classification Report](Screenshot%202026-12-19%20181029.png)
+
+### 4. Cross-Validation Results
+![Cross Validation](Screenshot%202026-12-19%20181253.png)
+
+### 5. Confusion Matrix
+![Confusion Matrix](Screenshot%202026-12-19%20181419.png)
+
 ## Author
 Hariprasath R
 
